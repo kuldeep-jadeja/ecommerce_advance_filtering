@@ -29,11 +29,11 @@ export default function App({ Component, pageProps }) {
       <aside className="sidebar">
         <Link href="/" className="brand">
           <span className="brand-mark">
-            EM
+            GOD
           </span>
 
           <span>
-            Commerce Desk
+            Lord of the Merch
           </span>
         </Link>
 
